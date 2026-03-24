@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /_astro/
+
+Sitemap: https://sky-ysk.github.io/sitemap-index.xml
